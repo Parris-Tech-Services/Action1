@@ -48,6 +48,10 @@ The Windows and Fedora apps prompt for credentials at runtime and do not persist
 
 For v0.3, the API credential must have permissions sufficient to run scripts (`Use Scripts`) in Action1.
 
+## Documentation quality advisory
+
+Changes to this README run the pinned [AntiSlop advisory](https://github.com/Parris-Tech-Services/AntiSlop). It reports aggregate editorial signals only. The workflow reads only this public README; it does not receive Action1 credentials, endpoint metadata, diagnostic reports, or fleet data.
+
 ## Windows
 
 ### Requirements
